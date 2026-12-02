@@ -20,6 +20,6 @@ UC Open is not your typical research conference. We want to hear what worked and
 
 ## Get involved
 
-- **Call for proposals**: opens December 1, 2026
+- **[Call for proposals](https://forms.gle/TnxTjbFdcHmx6Zsa6)**
 - **Registration**: opens mid-January 2027
 - **Sponsorship**: details coming soon
