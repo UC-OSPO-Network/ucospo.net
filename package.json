@@ -19,7 +19,7 @@
     "ical-generator": "^8.0.1",
     "linkinator": "^7.0.0",
     "mystmd": "^1.8.2",
-    "node-ical": "^0.20.1",
+    "node-ical": "^0.21.0",
     "pa11y-ci": "^4.1.0",
     "rss-parser": "^3.13.0",
     "serve": "^14.2.6"
