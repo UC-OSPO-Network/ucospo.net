@@ -38,6 +38,10 @@ project:
           children:
             - file: about/governance/index.md
             - file: about/governance/model.md
+            - file: about/governance/alignment-summaries/index.md
+              children:
+                - pattern: about/governance/alignment-summaries/2*.md
+                  hidden: true
             - file: about/governance/stewardship-summaries/index.md
               children:
                 - pattern: about/governance/stewardship-summaries/2*.md
