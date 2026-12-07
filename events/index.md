@@ -57,69 +57,7 @@ The Open Source Lounge, hosted by UCSB but open to all UC affiliates, is a co-wo
 
 Save the date! The call for proposals opens December 1, and registration opens in mid-January 2027. See the [UC Open 2027 page](uc-open-2027/index.md) for details.
 
-### UC Berkeley OSPO Monthly Meetup: November
-
-**When**: Thursday, November 19 2026, 3-5:00pm Pacific (in person from 3pm, online from 3:30pm)\
-**Where**: Hybrid. In person at the Gateway Building, Social Kitchen, Room 1420 at UC Berkeley, and online ([sign up for the Zoom link](https://forms.gle/fKjzxbKFScfAMxks5))\
-**Who**: Anyone (including students and staff!)
-
-Berkeley's OSPO, BIDS, and D-Lab host a monthly fireside chat and Q&A, followed by community gathering time with drinks and snacks. November's guest and topic are still to be announced; see the [full series](https://bids.berkeley.edu/programs-initiatives/open-source-program-office-ospo) for updates.
-
-:::{div}
-:class: register-btn
-[Register here](https://events.berkeley.edu/BIDS/event/327532-ospo-monthly-meetup-november)
-:::
-
-(alignment-group-meeting)=
-
-### Alignment Group (open governance meeting)
-
-**When**: Wednesday, November 25 2026 at 11am Pacific / 19:00 UTC; fourth Wednesday of every month\
-**Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/87582153282) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NjJiY2FxZGRqZHVhOHQycWNoaWM1aG8yYTcgY185MmNhNzQ5YjRjMDFmMjIxZTE2ODY2YzYyNGJlNDM3N2Y4Y2NlZmJmMGEwNzllYzM3ZjY5NjA2NjNjNDg2ZTc5QGc&amp;tmsrc=c_92ca749b4c01f221e16866c624be4377f8ccefbf0a079ec37f6960663c486e79%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
-**Who**: Working-group delegates, and anyone interested in how the Network is run
-
-The Alignment Group brings together the chairs and delegates of the Network's Working Groups to coordinate cross-cutting work and keep the groups aligned as the Network's governance takes shape. Working-group delegates are asked to attend, and everyone in the UC open source community (and beyond!) is welcome to join and listen in.
-
 (orb-community-call)=
-
-### ORB Community Call: December
-
-**When**: Tuesday, December 1 2026, 1pm-2pm Pacific / 21:00-22:00 UTC; first Tuesday of every month\
-**Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/83628810634) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NWQ2a2pvY2xzdWYxN2EyZWVzbXAwMjRnZzhfMjAyNjEwMDZUMjAwMDAwWiBjXzk5ZTQ1NmUxZDNkMWQ1ZDMyMGZiMzUzNjQ3NjE3ZmI3MmQ5ZDljMDFmYzkzNjhlZDc2ZTgzMGM3ZTU5MTA4ZTZAZw&amp;tmsrc=c_99e456e1d3d1d5d320fb353647617fb72d9d9c01fc9368ed76e830c7e59108e6%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
-**Who**: Anyone
-
-Join the Open Repository Browser (ORB) working group for our regular community call. We'll make engineering decisions regarding the ORB toolkit, an open-source AI/ML-based pipeline for discovering academic open source projects.
-
-- [ORB dashboard](https://juanis2112-repoexplorer.share.connect.posit.cloud/)
-- [ORB paper](https://doi.org/10.48550/arXiv.2506.18359)
-- ORB repositories: [repofinder](https://github.com/UC-OSPO-Network/repofinder), [repoexplorer](https://github.com/UC-OSPO-Network/repoexplorer)
-
-(all-campus-meetup)=
-
-### All-Campus Virtual Meetup: Ten years of browser extensions
-
-**When**: Thursday, December 3 2026 at 10am Pacific / 18:00 UTC\
-**Where**: Zoom ([registration required](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA))\
-**Who**: Anyone—students, staff, faculty, researchers, and folks outside UC all welcome!
-
-UCLA hosts December's meetup. Neal Fultz became interested in browser extensions after the Anthem data breach, when his identity was among those sold on the dark web, and has written six more extensions since. He'll talk about why and how he built them, and how the browser extension ecosystem differs from other open source communities.
-
-Guest speaker:
-
-- Neal Fultz is the statistical consultant for [njnm](https://www.njnm.co) and for UCLA Social Sciences. You can reach him at [nfultz@ucla.edu](mailto:nfultz@ucla.edu) or [book a time with him](https://calendly.com/sscert-stats/).
-
-:::{div}
-:class: register-btn
-[Register here](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA)
-:::
-
-### Alignment Group: December
-
-**When**: Wednesday, December 23 2026 at 11am Pacific / 19:00 UTC; fourth Wednesday of every month\
-**Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/87582153282) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NjJiY2FxZGRqZHVhOHQycWNoaWM1aG8yYTcgY185MmNhNzQ5YjRjMDFmMjIxZTE2ODY2YzYyNGJlNDM3N2Y4Y2NlZmJmMGEwNzllYzM3ZjY5NjA2NjNjNDg2ZTc5QGc&amp;tmsrc=c_92ca749b4c01f221e16866c624be4377f8ccefbf0a079ec37f6960663c486e79%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
-**Who**: Working-group delegates, and anyone interested in how the Network is run
-
-The Alignment Group brings together the chairs and delegates of the Network's Working Groups to coordinate cross-cutting work and keep the groups aligned as the Network's governance takes shape. Working-group delegates are asked to attend, and everyone in the UC open source community (and beyond!) is welcome to join and listen in.
 
 ### ORB Community Call: January
 
@@ -132,6 +70,8 @@ Join the Open Repository Browser (ORB) working group for our regular community c
 - [ORB dashboard](https://juanis2112-repoexplorer.share.connect.posit.cloud/)
 - [ORB paper](https://doi.org/10.48550/arXiv.2506.18359)
 - ORB repositories: [repofinder](https://github.com/UC-OSPO-Network/repofinder), [repoexplorer](https://github.com/UC-OSPO-Network/repoexplorer)
+
+(alignment-group-meeting)=
 
 ### Alignment Group: January
 
@@ -152,6 +92,8 @@ Join the Open Repository Browser (ORB) working group for our regular community c
 - [ORB dashboard](https://juanis2112-repoexplorer.share.connect.posit.cloud/)
 - [ORB paper](https://doi.org/10.48550/arXiv.2506.18359)
 - ORB repositories: [repofinder](https://github.com/UC-OSPO-Network/repofinder), [repoexplorer](https://github.com/UC-OSPO-Network/repoexplorer)
+
+(all-campus-meetup)=
 
 ### All-Campus Virtual Meetup: February
 
@@ -221,6 +163,28 @@ Speakers and host campus TBA!
 The Alignment Group brings together the chairs and delegates of the Network's Working Groups to coordinate cross-cutting work and keep the groups aligned as the Network's governance takes shape. Working-group delegates are asked to attend, and everyone in the UC open source community (and beyond!) is welcome to join and listen in.
 
 ## Past Events
+
+(all-campus-meetup-2026-12)=
+
+### December 2026 All-Campus Virtual Meetup: Ten years of browser extensions
+
+**When**: Thursday, December 3 2026 at 10am Pacific / 18:00 UTC\
+**Where**: Zoom\
+**Who**: Anyone—students, staff, faculty, researchers, and folks outside UC all welcome!
+
+UCLA hosted December's meetup. Neal Fultz became interested in browser extensions after the Anthem data breach, when his identity was among those sold on the dark web, and has written six more extensions since. He talked about why and how he built them, and how the browser extension ecosystem differs from other open source communities.
+
+Guest speaker:
+
+- Neal Fultz is the statistical consultant for [njnm](https://www.njnm.co) and for UCLA Social Sciences. You can reach him at [nfultz@ucla.edu](mailto:nfultz@ucla.edu) or [book a time with him](https://calendly.com/sscert-stats/).
+
+### UC Berkeley OSPO Monthly Meetup: November
+
+**When**: Thursday, November 19 2026, 3-5pm Pacific (in person from 3pm, online from 3:30pm)\
+**Where**: Hybrid. In person at the Gateway Building, Social Kitchen, Room 1420 at UC Berkeley, and online\
+**Who**: Anyone (including students and staff!)
+
+Berkeley's OSPO, BIDS, and D-Lab hosted their monthly fireside chat and Q&A, followed by community gathering time with drinks and snacks. See the [full series](https://bids.berkeley.edu/programs-initiatives/open-source-program-office-ospo) for past and upcoming meetups.
 
 ### BIDS Seminar: Notebook.link, with Sylvain Corlay and Jeremy Tuloup
 
