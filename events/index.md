@@ -47,71 +47,21 @@ The Open Source Lounge, hosted by UCSB but open to all UC affiliates, is a co-wo
 
 ## Upcoming Events
 
-### UC Berkeley OSPO Monthly Meetup: Open Source AI Models
+% EVENT:PINNED
 
-**When**: Thursday, October 15 2026, 3-5pm Pacific (in person from 3pm, online from 3:30pm)\
-**Where**: Hybrid. In person at the Gateway Building, Social Kitchen, Room 1420 at UC Berkeley, and online ([sign up for the Zoom link](https://forms.gle/fKjzxbKFScfAMxks5))\
-**Who**: Anyone (including students and staff!)
+### UC Open 2027: Open by Design
 
-Berkeley's OSPO, BIDS, and D-Lab host a monthly fireside chat and Q&A, followed by community gathering time with drinks and snacks. October's topic is open source AI: sovereign implementations, data privacy, researcher and user surveillance, and building a more diverse AI ecosystem.
+**When**: Wednesday, April 21 and Thursday, April 22 2027\
+**Where**: Loma Pelona Center, UC Santa Barbara\
+**Who**: Researchers, students, and staff from across the University of California, along with industry and community partners
 
-:::{div}
-:class: register-btn
-[Register here](https://events.berkeley.edu/BIDS/event/327522-ospo-monthly-meetup-open-source-ai-models)
-:::
-
-### CruzCon: Open Source for Research & Innovation
-
-**When**: Thursday, October 22 2026, 10am-5pm Pacific\
-**Where**: Seymour Marine Discovery Center, UC Santa Cruz\
-**Who**: UC researchers, faculty, students, campus leadership, and industry partners
-
-CruzCon is a day exploring open source in research and innovation, hosted by the UC Santa Cruz Open Source Program Office and the Center for Research in Open Source Software (CROSS) together with CITRIS.
-
-The draft program runs two panels, "Open Source Ecosystems as a Pathway to University Innovation" and "Campus Infrastructure Supporting Open Source and Impact", alongside a fireside chat, a keynote, lunch and demos, and a closing discussion on institutionalizing open source infrastructure. Attendees are also invited to the CROSS Annual Oktoberfest, held immediately after the conference.
-
-Full schedule on the [UCSC OSPO website](https://ucsc-ospo.github.io/event/20261022-cruzcon/).
-
-:::{div}
-:class: register-btn
-[Register here](https://docs.google.com/forms/d/e/1FAIpQLSe9kqcmwp-OotTb9cUlhJ5CGttoGitT-aHg8JIqcKZC1-T0WQ/viewform)
-:::
-
-### Reboot the Earth Hackathon @ Davis
-
-**When**: Friday, October 23 and Saturday, October 24 2026\
-**Where**: Peter J. Shields Library, UC Davis campus\
-**Who**: Students from any university or college; no coding experience required (each team needs at least one UC Davis student)
-
-UC Davis joins the United Nations' [Reboot the Earth](https://unite.un.org/en/reboot-earth) hackathon series, in which student teams spend two days building open source solutions to real-world climate and sustainability challenges set by researchers and practitioners, with support from mentors and a judging round on day two. It's free to take part.
-
-This year's challenges:
-
-- **Wildfire**: build a web tool that helps land managers find the right drone-mapped forest data from the [Open Forest Observatory](https://openforestobservatory.org/)
-- **More climate challenges for Northern California and the Central Valley**: further challenges are in development with researchers and practitioners in the region
-
-The winning team is invited to [UN Open Source Week](https://www.unopensource.org/) in New York!
-
-**Registration closes October 15 2026.**
-
-:::{div}
-:class: register-btn
-[Register here](https://events.library.ucdavis.edu/event/reboot-the-earth-hackathon-ucdavis)
-:::
-
-### Alignment Group (open governance meeting)
-
-**When**: Wednesday, October 28 2026 at 11am Pacific / 18:00 UTC; fourth Wednesday of every month\
-**Where**: [Zoom](https://ucsb.zoom.us/j/87582153282)\
-**Who**: Working-group delegates, and anyone interested in how the Network is run
-
-The Alignment Group brings together the chairs and delegates of the Network's Working Groups to coordinate cross-cutting work and keep the groups aligned as the Network's governance takes shape. Working-group delegates are asked to attend, and everyone in the UC open source community (and beyond!) is welcome to join and listen in.
+Save the date! The call for proposals opens December 1, and registration opens in mid-January 2027. See the [UC Open 2027 page](uc-open-2027/index.md) for details.
 
 (orb-community-call)=
 
-### ORB Community Call
+### ORB Community Call: January
 
-**When**: Tuesday, November 3 2026, 1pm-2pm Pacific / 21:00-22:00 UTC; first Tuesday of every month\
+**When**: Tuesday, January 5 2027, 1pm-2pm Pacific / 21:00-22:00 UTC; first Tuesday of every month\
 **Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/83628810634) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NWQ2a2pvY2xzdWYxN2EyZWVzbXAwMjRnZzhfMjAyNjEwMDZUMjAwMDAwWiBjXzk5ZTQ1NmUxZDNkMWQ1ZDMyMGZiMzUzNjQ3NjE3ZmI3MmQ5ZDljMDFmYzkzNjhlZDc2ZTgzMGM3ZTU5MTA4ZTZAZw&amp;tmsrc=c_99e456e1d3d1d5d320fb353647617fb72d9d9c01fc9368ed76e830c7e59108e6%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
 **Who**: Anyone
 
@@ -121,53 +71,180 @@ Join the Open Repository Browser (ORB) working group for our regular community c
 - [ORB paper](https://doi.org/10.48550/arXiv.2506.18359)
 - ORB repositories: [repofinder](https://github.com/UC-OSPO-Network/repofinder), [repoexplorer](https://github.com/UC-OSPO-Network/repoexplorer)
 
-(all-campus-meetup-2026-11)=
+(alignment-group-meeting)=
 
-### All-Campus Virtual Meetup: Open source and your tech transfer office
+### Alignment Group: January
 
-**When**: Thursday, November 5 2026 at 10am Pacific / 18:00 UTC\
-**Where**: Zoom ([registration required](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA?_x_zm_rtaid=OiQAvBT7RCO0AcP-4NRp2A.1782150197524.7f0e8301105759d998584e0c50412276&_x_zm_rhtaid=561#/registration))\
-**Who**: Anyone—students, staff, faculty, researchers, and folks outside UC all welcome!
+**When**: Wednesday, January 27 2027 at 11am Pacific / 19:00 UTC; fourth Wednesday of every month\
+**Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/87582153282) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NjJiY2FxZGRqZHVhOHQycWNoaWM1aG8yYTcgY185MmNhNzQ5YjRjMDFmMjIxZTE2ODY2YzYyNGJlNDM3N2Y4Y2NlZmJmMGEwNzllYzM3ZjY5NjA2NjNjNDg2ZTc5QGc&amp;tmsrc=c_92ca749b4c01f221e16866c624be4377f8ccefbf0a079ec37f6960663c486e79%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
+**Who**: Working-group delegates, and anyone interested in how the Network is run
 
-Thinking about open-sourcing your research software but unsure how to approach your Tech Transfer Office (TTO)? Steven Tudor, Director of the Technology Transfer Office at UC Davis, and Mike Cohen, Director of Innovation Ecosystem Development in UC Berkeley's TTO, join us to talk about what their offices actually do when a researcher wants to release code as open source, the worries researchers bring to them most often, and what information the TTO needs to help researchers make decisions. We'll also talk about how your campus OSPO can serve as a first stop on the way to tech transfer, so you can feel informed and confident when you meet with the TTO.
+The Alignment Group brings together the chairs and delegates of the Network's Working Groups to coordinate cross-cutting work and keep the groups aligned as the Network's governance takes shape. Working-group delegates are asked to attend, and everyone in the UC open source community (and beyond!) is welcome to join and listen in.
 
-Guest speakers:
+### ORB Community Call: February
 
-- Steven Tudor is Director of the TTO at UC Davis, where he leads the university’s intellectual property management and commercialization activities. His work focuses on helping researchers navigate intellectual property, licensing, and commercialization while supporting practical pathways for moving university innovations into broader use.
-- Mike Cohen is Director of Innovation Ecosystem Development in UC Berkeley's TTO, where he drives initiatives and license agreements that catalyze the commercialization of UC Berkeley innovations and support the funding of campus research. In 2019, he led the development of UC Berkeley's [Open Source Software Startup (OS3) Good-Standing Program](https://ipira.berkeley.edu/open-source-software-startup-program), which enables the university to obtain stock equity in startups that spin out of the university leveraging software developed at, and open-sourced by, the university.
+**When**: Tuesday, February 2 2027, 1pm-2pm Pacific / 21:00-22:00 UTC; first Tuesday of every month\
+**Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/83628810634) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NWQ2a2pvY2xzdWYxN2EyZWVzbXAwMjRnZzhfMjAyNjEwMDZUMjAwMDAwWiBjXzk5ZTQ1NmUxZDNkMWQ1ZDMyMGZiMzUzNjQ3NjE3ZmI3MmQ5ZDljMDFmYzkzNjhlZDc2ZTgzMGM3ZTU5MTA4ZTZAZw&amp;tmsrc=c_99e456e1d3d1d5d320fb353647617fb72d9d9c01fc9368ed76e830c7e59108e6%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
+**Who**: Anyone
 
-:::{div}
-:class: register-btn
-[Register here](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA?_x_zm_rtaid=OiQAvBT7RCO0AcP-4NRp2A.1782150197524.7f0e8301105759d998584e0c50412276&_x_zm_rhtaid=561#/registration)
-:::
+Join the Open Repository Browser (ORB) working group for our regular community call. We'll make engineering decisions regarding the ORB toolkit, an open-source AI/ML-based pipeline for discovering academic open source projects.
 
-### UC Berkeley OSPO Monthly Meetup: November
+- [ORB dashboard](https://juanis2112-repoexplorer.share.connect.posit.cloud/)
+- [ORB paper](https://doi.org/10.48550/arXiv.2506.18359)
+- ORB repositories: [repofinder](https://github.com/UC-OSPO-Network/repofinder), [repoexplorer](https://github.com/UC-OSPO-Network/repoexplorer)
 
-**When**: Thursday, November 19 2026, 3-5:00pm Pacific (in person from 3pm, online from 3:30pm)\
-**Where**: Hybrid. In person at the Gateway Building, Social Kitchen, Room 1420 at UC Berkeley, and online ([sign up for the Zoom link](https://forms.gle/fKjzxbKFScfAMxks5))\
-**Who**: Anyone (including students and staff!)
+(all-campus-meetup)=
 
-Berkeley's OSPO, BIDS, and D-Lab host a monthly fireside chat and Q&A, followed by community gathering time with drinks and snacks. November's guest and topic are still to be announced; see the [full series](https://bids.berkeley.edu/programs-initiatives/open-source-program-office-ospo) for updates.
+### All-Campus Virtual Meetup: February
 
-:::{div}
-:class: register-btn
-[Register here](https://events.berkeley.edu/BIDS/event/327532-ospo-monthly-meetup-november)
-:::
-
-### All-Campus Virtual Meetup: December
-
-**When**: Thursday, December 3 2026 at 10am Pacific / 18:00 UTC\
-**Where**: Zoom ([registration required](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA?_x_zm_rtaid=OiQAvBT7RCO0AcP-4NRp2A.1782150197524.7f0e8301105759d998584e0c50412276&_x_zm_rhtaid=561#/registration))\
+**When**: Thursday, February 4 2027 at 10am Pacific / 18:00 UTC\
+**Where**: Zoom ([registration required](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA))\
 **Who**: Anyone—students, staff, faculty, researchers, and folks outside UC all welcome!
 
 Speakers and host campus TBA!
 
 :::{div}
 :class: register-btn
-[Register here](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA?_x_zm_rtaid=OiQAvBT7RCO0AcP-4NRp2A.1782150197524.7f0e8301105759d998584e0c50412276&_x_zm_rhtaid=561#/registration)
+[Register here](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA)
 :::
 
+### UC Berkeley OSPO Monthly Meetup: February
+
+**When**: Thursday, February 18 2027, 3-5pm Pacific\
+**Where**: In person at the Berkeley Institute for Data Science, 2300 Hearst Ave, UC Berkeley (see the [event page](https://luma.com/71fkzhut) for details)\
+**Who**: Anyone (including students and staff!)
+
+Berkeley's OSPO, BIDS, and D-Lab host a monthly fireside chat and Q&A, followed by community gathering time. February's guest and topic are still to be announced; see the [full series](https://bids.berkeley.edu/programs-initiatives/open-source-program-office-ospo) for updates.
+
+:::{div}
+:class: register-btn
+[Register here](https://luma.com/71fkzhut)
+:::
+
+### Alignment Group: February
+
+**When**: Wednesday, February 24 2027 at 11am Pacific / 19:00 UTC; fourth Wednesday of every month\
+**Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/87582153282) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NjJiY2FxZGRqZHVhOHQycWNoaWM1aG8yYTcgY185MmNhNzQ5YjRjMDFmMjIxZTE2ODY2YzYyNGJlNDM3N2Y4Y2NlZmJmMGEwNzllYzM3ZjY5NjA2NjNjNDg2ZTc5QGc&amp;tmsrc=c_92ca749b4c01f221e16866c624be4377f8ccefbf0a079ec37f6960663c486e79%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
+**Who**: Working-group delegates, and anyone interested in how the Network is run
+
+The Alignment Group brings together the chairs and delegates of the Network's Working Groups to coordinate cross-cutting work and keep the groups aligned as the Network's governance takes shape. Working-group delegates are asked to attend, and everyone in the UC open source community (and beyond!) is welcome to join and listen in.
+
+### ORB Community Call: March
+
+**When**: Tuesday, March 2 2027, 1pm-2pm Pacific / 21:00-22:00 UTC; first Tuesday of every month\
+**Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/83628810634) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NWQ2a2pvY2xzdWYxN2EyZWVzbXAwMjRnZzhfMjAyNjEwMDZUMjAwMDAwWiBjXzk5ZTQ1NmUxZDNkMWQ1ZDMyMGZiMzUzNjQ3NjE3ZmI3MmQ5ZDljMDFmYzkzNjhlZDc2ZTgzMGM3ZTU5MTA4ZTZAZw&amp;tmsrc=c_99e456e1d3d1d5d320fb353647617fb72d9d9c01fc9368ed76e830c7e59108e6%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
+**Who**: Anyone
+
+Join the Open Repository Browser (ORB) working group for our regular community call. We'll make engineering decisions regarding the ORB toolkit, an open-source AI/ML-based pipeline for discovering academic open source projects.
+
+- [ORB dashboard](https://juanis2112-repoexplorer.share.connect.posit.cloud/)
+- [ORB paper](https://doi.org/10.48550/arXiv.2506.18359)
+- ORB repositories: [repofinder](https://github.com/UC-OSPO-Network/repofinder), [repoexplorer](https://github.com/UC-OSPO-Network/repoexplorer)
+
+### All-Campus Virtual Meetup: March
+
+**When**: Thursday, March 4 2027 at 10am Pacific / 18:00 UTC\
+**Where**: Zoom ([registration required](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA))\
+**Who**: Anyone—students, staff, faculty, researchers, and folks outside UC all welcome!
+
+Speakers and host campus TBA!
+
+:::{div}
+:class: register-btn
+[Register here](https://ucdavis.zoom.us/meeting/register/Mr0pGJ7mQhymTi19oT86JA)
+:::
+
+### Alignment Group: March
+
+**When**: Wednesday, March 24 2027 at 11am Pacific / 19:00 UTC; fourth Wednesday of every month\
+**Where**: Zoom. [Direct Zoom link](https://ucsb.zoom.us/j/87582153282) or add to your calendar: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NjJiY2FxZGRqZHVhOHQycWNoaWM1aG8yYTcgY185MmNhNzQ5YjRjMDFmMjIxZTE2ODY2YzYyNGJlNDM3N2Y4Y2NlZmJmMGEwNzllYzM3ZjY5NjA2NjNjNDg2ZTc5QGc&amp;tmsrc=c_92ca749b4c01f221e16866c624be4377f8ccefbf0a079ec37f6960663c486e79%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>\
+**Who**: Working-group delegates, and anyone interested in how the Network is run
+
+The Alignment Group brings together the chairs and delegates of the Network's Working Groups to coordinate cross-cutting work and keep the groups aligned as the Network's governance takes shape. Working-group delegates are asked to attend, and everyone in the UC open source community (and beyond!) is welcome to join and listen in.
+
 ## Past Events
+
+(all-campus-meetup-2026-12)=
+
+### December 2026 All-Campus Virtual Meetup: Ten years of browser extensions
+
+**When**: Thursday, December 3 2026 at 10am Pacific / 18:00 UTC\
+**Where**: Zoom\
+**Who**: Anyone—students, staff, faculty, researchers, and folks outside UC all welcome!
+
+UCLA hosted December's meetup. Neal Fultz became interested in browser extensions after the Anthem data breach, when his identity was among those sold on the dark web, and has written six more extensions since. He talked about why and how he built them, and how the browser extension ecosystem differs from other open source communities.
+
+Guest speaker:
+
+- Neal Fultz is the statistical consultant for [njnm](https://www.njnm.co) and for UCLA Social Sciences. You can reach him at [nfultz@ucla.edu](mailto:nfultz@ucla.edu) or [book a time with him](https://calendly.com/sscert-stats/).
+
+### UC Berkeley OSPO Monthly Meetup: November
+
+**When**: Thursday, November 19 2026, 3-5pm Pacific (in person from 3pm, online from 3:30pm)\
+**Where**: Hybrid. In person at the Gateway Building, Social Kitchen, Room 1420 at UC Berkeley, and online\
+**Who**: Anyone (including students and staff!)
+
+Berkeley's OSPO, BIDS, and D-Lab hosted their monthly fireside chat and Q&A, followed by community gathering time with drinks and snacks. See the [full series](https://bids.berkeley.edu/programs-initiatives/open-source-program-office-ospo) for past and upcoming meetups.
+
+### BIDS Seminar: Notebook.link, with Sylvain Corlay and Jeremy Tuloup
+
+**When**: Tuesday, November 10 2026, 11am Pacific / 19:00 UTC\
+**Where**: Hybrid. In person at the Gateway Building, Social Kitchen, Room 1420 at UC Berkeley, and online\
+**Who**: Anyone, especially researchers and educators using Jupyter at scale
+
+BIDS and the Berkeley OSPO welcomed Sylvain Corlay and Jeremy Tuloup, CEO and Technical Director at [QuantStack](https://quantstack.net/about) and long-time leaders in the Jupyter community. In "Notebook.link: Rethinking Scientific Communication with Scalable, Interactive, AI-enabled Jupyter Notebooks," they presented [Notebook.link](https://notebook.link/), a platform for sharing live, interactive notebooks (with language kernels, widgets, and custom packages) publicly at scale and embedding them in articles, blogs, and presentations. They also gave an overview of the current options for using AI in Jupyter, from terminal coding agents to Jupyter AI's chat and notebook tools, and talked about Jupyter's impact on open science, reproducibility, and public engagement with research.
+
+(all-campus-meetup-2026-11)=
+
+### November 2026 All-Campus Virtual Meetup: Open source and your tech transfer office
+
+**When**: Thursday, November 5 2026 at 10am Pacific / 18:00 UTC\
+**Where**: Zoom\
+**Who**: Anyone—students, staff, faculty, researchers, and folks outside UC all welcome!
+
+Steven Tudor, Director of the Technology Transfer Office (TTO) at UC Davis, and Mike Cohen, Director of Innovation Ecosystem Development in UC Berkeley's TTO, talked about what their offices actually do when a researcher wants to release code as open source, the worries researchers bring to them most often, and what information the TTO needs to help researchers make decisions. We also talked about how your campus OSPO can serve as a first stop on the way to tech transfer.
+
+Guest speakers:
+
+- Steven Tudor is Director of the TTO at UC Davis, where he leads the university’s intellectual property management and commercialization activities. His work focuses on helping researchers navigate intellectual property, licensing, and commercialization while supporting practical pathways for moving university innovations into broader use.
+- Mike Cohen is Director of Innovation Ecosystem Development in UC Berkeley's TTO, where he drives initiatives and license agreements that catalyze the commercialization of UC Berkeley innovations and support the funding of campus research. In 2019, he led the development of UC Berkeley's [Open Source Software Startup (OS3) Good-Standing Program](https://ipira.berkeley.edu/open-source-software-startup-program), which enables the university to obtain stock equity in startups that spin out of the university leveraging software developed at, and open-sourced by, the university.
+
+You can [watch the recording](https://www.youtube.com/watch?v=v4y9JrznWM8) if you missed it!
+
+### Reboot the Earth Hackathon @ Davis
+
+**When**: Friday, October 23 and Saturday, October 24 2026\
+**Where**: Peter J. Shields Library, UC Davis campus\
+**Who**: Students from any university or college; no coding experience required (each team needed at least one UC Davis student)
+
+UC Davis joined the United Nations' [Reboot the Earth](https://unite.un.org/en/reboot-earth) hackathon series, in which student teams spent two days building open source solutions to real-world climate and sustainability challenges set by researchers and practitioners, with support from mentors and a judging round on day two.
+
+This year's challenges included:
+
+- **Wildfire**: build a web tool that helps land managers find the right drone-mapped forest data from the [Open Forest Observatory](https://openforestobservatory.org/)
+- **More climate challenges for Northern California and the Central Valley**: further challenges from researchers and practitioners in the region
+
+The winning team is invited to [UN Open Source Week](https://www.unopensource.org/) in New York!
+
+### CruzCon: Open Source for Research & Innovation
+
+**When**: Thursday, October 22 2026, 10am-5pm Pacific\
+**Where**: Seymour Marine Discovery Center, UC Santa Cruz\
+**Who**: UC researchers, faculty, students, campus leadership, and industry partners
+
+CruzCon was a day exploring open source in research and innovation, hosted by the UC Santa Cruz Open Source Program Office and the Center for Research in Open Source Software (CROSS) together with CITRIS.
+
+The program included two panels, "Open Source Ecosystems as a Pathway to University Innovation" and "Campus Infrastructure Supporting Open Source and Impact", alongside a fireside chat, a keynote, lunch and demos, and a closing discussion on institutionalizing open source infrastructure, followed by the CROSS Annual Oktoberfest.
+
+More on the [UCSC OSPO website](https://ucsc-ospo.github.io/event/20261022-cruzcon/).
+
+### UC Berkeley OSPO Monthly Meetup: Open Source AI Models
+
+**When**: Thursday, October 15 2026, 3-5pm Pacific (in person from 3pm, online from 3:30pm)\
+**Where**: Hybrid. In person at the Gateway Building, Social Kitchen, Room 1420 at UC Berkeley, and online\
+**Who**: Anyone (including students and staff!)
+
+Berkeley's OSPO, BIDS, and D-Lab hosted their monthly fireside chat and Q&A, followed by community gathering time with drinks and snacks. October's topic was open source AI: sovereign implementations, data privacy, researcher and user surveillance, and building a more diverse AI ecosystem.
 
 ### How to Contribute to Open Source Software
 

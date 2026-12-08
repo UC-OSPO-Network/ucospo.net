@@ -38,6 +38,10 @@ project:
           children:
             - file: about/governance/index.md
             - file: about/governance/model.md
+            - file: about/governance/alignment-summaries/index.md
+              children:
+                - pattern: about/governance/alignment-summaries/2*.md
+                  hidden: true
             - file: about/governance/stewardship-summaries/index.md
               children:
                 - pattern: about/governance/stewardship-summaries/2*.md
@@ -57,6 +61,8 @@ project:
               title: Los Angeles
             - file: san-diego/index.md
               title: San Diego
+            - title: San Francisco
+              url: https://ssc.ucsf.edu/
             - file: santa-barbara/index.md
               title: Santa Barbara
               children:
@@ -68,7 +74,9 @@ project:
     - title: Events
       children:
         - file: events/index.md
+        - file: events/uc-open-2027/index.md
         - file: events/uc-open-2026/index.md
+          hidden: true
         - pattern: events/uc-open-2026/talks/*.md
           hidden: true
         - pattern: events/uc-open-4-2025/**/*.md
