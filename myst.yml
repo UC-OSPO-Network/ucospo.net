@@ -38,6 +38,10 @@ project:
           children:
             - file: about/governance/index.md
             - file: about/governance/model.md
+            - file: about/governance/alignment-summaries/index.md
+              children:
+                - pattern: about/governance/alignment-summaries/2*.md
+                  hidden: true
             - file: about/governance/stewardship-summaries/index.md
               children:
                 - pattern: about/governance/stewardship-summaries/2*.md
@@ -81,6 +85,7 @@ project:
     - title: Blog
       children:
         - file: posts/index.md
+        - file: posts/davis-reboot-the-earth-2026/index.md
         - file: posts/ospo-meetup-2026-07-02/index.md
         - file: posts/sloan-sustainability-grant/index.md
         - file: posts/survey-results/index.md
