@@ -51,9 +51,10 @@ and tinkerers. This event is for UCSB graduate and undergraduate students. Pizza
 will be served for in-person attendees who registered in advance.
 
 **Past meetings**:
-* October 8, 2026: Alex Jenkins,
-Computer Engineering student at Georgia Tech and founder of the
-[LibreTech Collective](https://ltc.cc.gatech.edu/).
+
+- October 8, 2026: Alex Jenkins,
+  Computer Engineering student at Georgia Tech and founder of the
+  [LibreTech Collective](https://ltc.cc.gatech.edu/).
 
 **Details about our next Evening Edition coming soon!**
 
