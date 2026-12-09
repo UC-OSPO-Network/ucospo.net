@@ -172,11 +172,13 @@ The Alignment Group brings together the chairs and delegates of the Network's Wo
 **Where**: Zoom\
 **Who**: Anyone—students, staff, faculty, researchers, and folks outside UC all welcome!
 
-UCLA hosted December's meetup. Neal Fultz became interested in browser extensions after the Anthem data breach, when his identity was among those sold on the dark web, and has written six more extensions since. He talked about why and how he built them, and how the browser extension ecosystem differs from other open source communities.
+UCLA hosted December's meetup. Neal Fultz got into browser extensions after the 2015 Anthem data breach, when fixing his company's anti-fraud tools led him to the same bug in a million-user Google extension, and has written six more extensions since. He talked about why and how he built them, and how the browser extension ecosystem differs from other open source communities.
 
 Guest speaker:
 
 - Neal Fultz is the statistical consultant for [njnm](https://www.njnm.co) and for UCLA Social Sciences. You can reach him at [nfultz@ucla.edu](mailto:nfultz@ucla.edu) or [book a time with him](https://calendly.com/sscert-stats/).
+
+You can [watch the recording](https://youtu.be/eJiKuRLbY3s) if you missed it!
 
 ### UC Berkeley OSPO Monthly Meetup: November
 
