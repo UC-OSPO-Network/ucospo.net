@@ -10,6 +10,20 @@ After each meeting the group publishes a short summary and its key decisions. Fu
 :class: blog-cards
 ::::{grid} 1 2 3 3
 
+:::{card} November 2026
+:link: /about/governance/stewardship-summaries/2026-11
+:footer: November 16, 2026
+
+Conversations with UC leadership, two new vice chairs, and the future of ORB.
+:::
+
+:::{card} October 2026
+:link: /about/governance/stewardship-summaries/2026-10
+:footer: October 19, 2026
+
+Finishing the leadership engagement plan, a first pass at long-term sustainability, and a process for vice chairs.
+:::
+
 :::{card} September 2026
 :link: /about/governance/stewardship-summaries/2026-09
 :footer: September 21, 2026
