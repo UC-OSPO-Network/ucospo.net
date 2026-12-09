@@ -75,6 +75,8 @@ project:
       children:
         - file: events/index.md
         - file: events/uc-open-2027/index.md
+          children:
+            - file: events/uc-open-2027/sponsor.md
         - file: events/uc-open-2026/index.md
           hidden: true
         - pattern: events/uc-open-2026/talks/*.md
