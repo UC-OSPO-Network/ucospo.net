@@ -2,7 +2,7 @@
 title: Become a UC Open Sponsor!
 ---
 
-# Why Sponsor UC Open 2027?
+## Why Sponsor UC Open 2027?
 
 - **System-Wide UC Reach in One Room:** Connect directly with decision-makers, researchers, students, and OSPO leaders across all 10 UC campuses and the broader academic open source community.
 - **Accelerated Tool and Platform Adoption:** Put your technologies and initiatives directly in front of creators actively evaluating the tools they will adopt next.
