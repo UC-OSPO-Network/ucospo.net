@@ -22,4 +22,4 @@ UC Open is not your typical research conference. We want to hear what worked and
 
 - **[Call for proposals](https://forms.gle/TnxTjbFdcHmx6Zsa6)**
 - **Registration**: opens mid-January 2027
-- **[Sponsorship opportunities](./sponsor.md)**
+- **Interested in sponsorship opportunities?** Email us at [ospo@library.ucsb.edu](mailto:ospo@library.ucsb.edu)
