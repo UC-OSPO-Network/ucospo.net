@@ -11,9 +11,13 @@ title: Become a UC Open Sponsor!
 
 | Sponsorship Tier | Amount | Benefits                                                                                                                                                                                                       |
 | ---------------- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Platinum**     | $5,000 | 3-5 min welcome remarks at reception or sponsored “lunch and learn” workshop. 4 comp registrations. XL logo on signage and website. Website spotlight option. Optional flyer/swag item in registration packet. |
-| **Gold**         | $2,500 | Signage at lunch buffet and verbal thank you from organizers before lunch. 2 comp registrations. Large logo on signage and website. Optional flyer/swag item in registration packet.                           |
-| **Silver**       | $1,000 | Signage at coffee station. 1 comp registration. Medium logo on signage and website. Optional flyer/swag item in registration packet.                                                                           |
-| **Bronze**       | $500   | Small logo on signage and website. Optional flyer/swag item in registration packet.                                                                                                                            |
+| **Platinum**     | $10,000 | _Only one available!_ Reception welcome remarks and signage at reception. 4 reserved registrations. Website spotlight option. Extra large logo on website. Optional flyer/swag item in registration packet. |
+| **Gold**         | $8,000 | _Only two available!_ Signage at sponsored track. 2 reserved registrations. Website spotlight option. Large logo on website. Optional flyer/swag item in registration packet.                           |
+| **Silver**       | $5,000 | Signage at lunch. 1 reserved registration. Medium logo on website. Optional flyer/swag item in registration packet.                                                                           |
+| **Bronze**       | $2,500   | Signage at coffee station. Small logo on website. Optional flyer/swag item in registration packet.                                                                                                                            |
 
-**Contact [ospo-info-group@ucsc.edu](mailto:ospo-info-group@ucsc.edu) for details on how to sponsor this event!**
+**Reach out today to reserve your tier or to discuss custom sponsorship packages.**\
+Jessica Law\
+Associate Director of Development, UCSB Library\
+jessicamlaw@ucsb.edu\
+(805) 893‑2801
