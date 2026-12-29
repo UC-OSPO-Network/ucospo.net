@@ -10,6 +10,7 @@ install: ## Install Node dependencies (mystmd)
 html: ## Build MyST site in ./_build/html
 html: install
 	npx myst build --html
+	node scripts/normalize-build-output.js
 	node scripts/generate-feed.js
 	node scripts/aggregate-events.js
 
@@ -35,7 +36,7 @@ a11y: html
 	trap "kill $$SERVER_PID" EXIT; \
 	timeout 30 bash -c 'until curl -s http://localhost:4117 > /dev/null; do sleep 1; done'; \
 	npx pa11y-ci --sitemap http://localhost:4117/sitemap.xml \
-		--sitemap-find 'http://localhost:[0-9]+' \
+		--sitemap-find 'https://ucospo.net' \
 		--sitemap-replace 'http://localhost:4117' && \
 	npx pa11y --standard WCAG2AA \
 		--ignore "WCAG2AA.Principle1.Guideline1_3.1_3_1.F92,ARIA4" \
